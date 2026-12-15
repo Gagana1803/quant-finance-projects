@@ -26,5 +26,5 @@ fall back to simulated prices and print a warning, so the code still runs but th
 Gagana A — MSc Financial Economics, Manipal Academy of Higher Education. B.Sc. background in computer science
 and physics.
 
-See also: [Hawkes order flow in reinforcement-learning execution](https://github.com/<your-username>/hawkes-ppo-execution)
+See also: [Hawkes order flow in reinforcement-learning execution](https://github.com/Gagana1803/hawkes-ppo-execution)
 (MSc thesis).

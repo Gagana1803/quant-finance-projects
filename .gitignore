@@ -1,0 +1,16 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# data downloads
+*.csv
+*.parquet
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
